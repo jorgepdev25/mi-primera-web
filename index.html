@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Portafolio | Jorge</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <div class="perfil">
+            <img src="foto.jpg" alt="Foto de perfil">
+            <div>
+            <h1>Jorge</h1>
+            <p>Desarrollador Web Junior</p>
+        </div>
+        </div>
+        </header>
+
+    <main>
+
+        <section>
+           <h2>Sobre mí</h2>
+           <p>Soy licenciado en informática y estoy aprendiendo desarrollo web para trabajar en el área tecnológica.
+           Estoy enfocado en crear páginas web limpias, funcionales y responsive, y en seguir aprendiendo tecnológias we.
+           </p>
+           </section>
+
+        <section>
+            <h2>Habilidades</h2>
+            <ul>
+            <li>HTML</li>
+            <li>CSSS</li>
+            <li>JavaScript básico</li>
+            <li>Flexbox</li>
+            <li>Responsive Design</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Objetivos profesional</h2>
+            <p>Conseguir mi primer empleo como Desarrollador web junior y crecer profesionalmente en el área tecnológica</p>
+        </section>
+
+        <section>
+            <h2>Interacción</h2>
+        <div class="botones">   
+          <button id="btnSaludo">Saludar</button>
+
+          <button id="btnTema">Cambiar tema</button>
+           
+          <button id="btnContar">Contar visitas</button>
+        </div> 
+        <p id="saludo" class="saludo oculto">¡Hola! Gracias por visitar mi portafolio 😊</p>
+          <p id="contador">Has hecho clic 0 veces</p>  
+    </section>
+        
+        <section>
+            <h2>Contacto</h2>
+
+            <form id="formContacto">
+            <label>
+                Nombre:
+                <input type="text"id="nombre" placeholder="Tu nombre"/>
+            </label>
+
+            <label>Email:
+                <input type="email"id="email" placeholder="tunombre@email"/>
+            </label>
+
+            <label>Mensaje:
+                <textarea id="mensajeForm" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+            </label>
+
+            <button type="submit"id="btnEnviar">Enviar</button>
+
+            <p id="estado"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+       <p>©2026 - Jorge</p>
+       </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

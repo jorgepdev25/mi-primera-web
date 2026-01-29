@@ -1,0 +1,195 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background-color: #f6f7fb;
+  color: #111;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 30px 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.perfil img {
+  width: 150px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+}
+
+.perfil h1 {
+  font-size: 28px;
+}
+
+.perfil p {
+  color: #555;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #1a73e8;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+button {
+  padding: 12px 18px;
+  margin: 8px 8px 8px 0;
+  border: none;
+  border-radius: 10px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1558b0;
+}
+
+#mensaje,
+#contador,
+#estado {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1a73e8;
+}
+
+footer {
+  background-color: #111;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+body.dark {
+ background-color: #111;
+ color: #ffffff;
+}
+
+body.dark .header,
+body.dark section {
+  background-color: #1b1b1b;
+  border-color: #333;
+}
+
+body.dark .header *,
+body.dark section *{
+  color: #ffffff;
+}
+
+body.dark section h2 {
+  color: #7ab6ff;
+}
+
+body.dark input,
+body.dark textarea {
+  background-color: #111;
+  color: #ffffff;
+  border-color: #444;
+}
+
+body.dark footer {
+  background-color: #000;
+}
+
+@media (max-width: 768px) {
+  .perfil {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .perfil img {
+    width: 120px;
+  }
+
+  button {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+#btnSaludo {
+  background-color: #1e73be;
+  color: white;
+  border-color: #1e73be;
+}
+
+.interaccion {
+  text-align: center;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.saludo{
+  text-align: center;
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+.oculto{
+  display: none;
+}
